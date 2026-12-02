@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Gallery from "@/components/shop/gallery";
+import ProductOrder from "@/components/shop/product-order";
 import ProductCard from "@/components/shop/product-card";
 import { Accordion, Action, Photo } from "@/components/ui/editorial";
 import { categories, findBySlug, products } from "@/lib/catalogue";
@@ -9,6 +10,7 @@ import { priceLabel } from "@/lib/price";
 import "@/components/shop/cards.css";
 import "@/components/shop/storefront.css";
 import "@/components/shop/detail.css";
+import "@/components/inquiry/inquiry.css";
 
 type Props = PageProps<"/shop/[slug]">;
 
@@ -44,8 +46,8 @@ export default async function ProductPage({ params }: Props) {
           <h1 id="product-title">{product.name}</h1>
           <div className="price-row"><p>{price}</p><span className="availability eyebrow">{product.available ? "Available · One of a kind" : "Archive · Unavailable"}</span></div>
           <p>{product.description}</p>
-          {product.personalization && <p>{product.personalization}</p>}
-          <div className="actions"><Action href="/contact">Ask about this piece</Action></div>
+          {product.available ? <ProductOrder name={product.name} id={product.id} price={price} personalization={product.personalization} />
+            : <div className="actions"><Action href="/transform">Ask about a similar piece</Action></div>}
           <div>
             <Accordion title="Materials & dimensions">{product.materials}. {product.size}.</Accordion>
             <Accordion title="Care instructions">{product.care}</Accordion>
