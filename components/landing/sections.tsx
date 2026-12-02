@@ -205,7 +205,7 @@ export function WorkshopPreview() {
     <>
       <section className="band paper">
         <div className="wrap editorial-pair">
-          <div className="photo accessible-photo" data-parallax><Photo src="/images/editorial/patchwork-look.webp" alt="Relaxed creative fashion in reclaimed denim" /></div>
+          <div className="photo accessible-photo" data-parallax><Photo src="/images/editorial/studio-style.webp" alt="Two adults styling upcycled denim and embroidered clothing" /></div>
           <div className="editorial-copy">
             <p className="eyebrow accent">Style within reach</p>
             <h2 className="headline" data-reveal>CREATIVITY IS FOR EVERYONE.</h2>

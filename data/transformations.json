@@ -26,7 +26,7 @@
     "description": "A denim jacket remixed with contrast panels and visible stitching.",
     "story": "This design study keeps the familiar proportions of a denim jacket, adds bold panels at the shoulders and gives old fabric scraps a distinctive new use.",
     "stages": [
-      { "label": "Material study", "caption": "Indigo denim as a starting material.", "src": "/images/stories/old-jeans.webp", "alt": "Indigo denim showing visible texture" },
+      { "label": "Original", "caption": "A plain denim jacket, ready for a new look.", "src": "/images/stories/plain-denim-jacket.webp", "alt": "Plain faded indigo jacket on a worktable" },
       { "label": "Second life", "caption": "The finished look in a new mix of colors.", "src": "/images/products/reborn-denim-jacket.webp", "alt": "Denim jacket with colorful reclaimed patchwork" }
     ]
   }
