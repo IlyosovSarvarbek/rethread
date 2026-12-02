@@ -5,7 +5,7 @@ The feature branch builds on the existing Next.js 16.4.6 and React 19.3 applicat
 ## Milestones
 
 - Foundation. Reviewed the desktop and mobile homepage, catalogue and RT-006 product exports, plus the design system. Added the motion and icon libraries and local font packages.
-- Design system and shared layout. Implement the canvas palette, editorial type, stitched details, navigation and footer.
+- Design system and shared layout. Established canvas and paper surfaces, four local type families, focus states, and shared photography, buttons and accordions. Navigation and footer follow.
 - Content and homepage. Build the catalogue data, asset library, landing sections and scroll choreography.
 - Store and inquiries. Build the catalogue controls, product passport and Telegram handoff.
 - Studio pages. Complete the campaign, gallery, transformation form, services, workshops and reference pages.
