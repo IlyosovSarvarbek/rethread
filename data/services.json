@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "customized-denim",
+    "name": "Customized denim jackets and bags",
+    "description": "Personalize your denim with reclaimed patches, bold colors and your own details.",
+    "details": "Bring a jacket or bag you want to wear again. We can sketch a new layout around the pockets, seams and details you already love.",
+    "image": "/images/products/reborn-denim-jacket.webp"
+  },
+  {
+    "slug": "handmade-totes",
+    "name": "Handmade tote bags",
+    "description": "Useful everyday totes stitched from reclaimed clothing and unused fabrics.",
+    "details": "Explore the studio collection or ask about turning fabric you already own into a tote. The pattern depends on the amount, weight and condition of the material.",
+    "image": "/images/products/color-story-tote.webp"
+  },
+  {
+    "slug": "repair-and-alterations",
+    "name": "Clothing repair and alterations",
+    "description": "Mend worn areas, adjust the fit and give a favourite garment more time.",
+    "details": "Share pictures of damaged seams, holes or areas that need a fit adjustment. We can discuss a discreet repair or visible mending before any work is agreed.",
+    "image": "/images/stories/cut-and-stitch.webp"
+  },
+  {
+    "slug": "personalized-embroidery",
+    "name": "Personalized embroidery",
+    "description": "Add initials, meaningful symbols or a little color to something you own.",
+    "details": "Choose a motif, a placement and a few colors. The size and fabric help determine which details will work best.",
+    "image": "/images/products/bloom-embroidered-shirt.webp"
+  },
+  {
+    "slug": "diy-workshops",
+    "name": "DIY clothing redesign workshops",
+    "description": "Bring old clothes, learn practical techniques and make something of your own.",
+    "details": "The proposed beginner workshops cover denim redesign, hand embroidery and tote construction. See each session for what to bring and what you can expect to learn.",
+    "image": "/images/stories/workshop.webp"
+  }
+]

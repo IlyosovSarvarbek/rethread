@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "turn-denim-into-something-new",
+    "name": "Turn Denim into Something New",
+    "price": 18,
+    "duration": "2 hours",
+    "description": "Learn how to choose denim panels, plan a patch and use visible mending.",
+    "bring": "Old denim jeans or a jacket you are comfortable cutting or stitching.",
+    "outcomes": ["Map out a simple redesign", "Practice a reinforced patch", "Finish a small denim sample"],
+    "image": "/images/stories/cut-and-stitch.webp"
+  },
+  {
+    "slug": "personalize-with-embroidery",
+    "name": "Personalize with Embroidery",
+    "price": 15,
+    "duration": "90 minutes",
+    "description": "Try a handful of hand stitches and make a small motif your own.",
+    "bring": "A cotton shirt or a piece of non-stretch fabric.",
+    "outcomes": ["Transfer a simple motif", "Practice running and backstitch", "Plan an embroidered detail for a garment"],
+    "image": "/images/stories/patchwork-detail.webp"
+  },
+  {
+    "slug": "create-your-own-tote",
+    "name": "Create Your Own Tote Bag",
+    "price": 20,
+    "duration": "2.5 hours",
+    "description": "Piece together reclaimed fabric and learn the basics of building a tote.",
+    "bring": "A couple of old cotton shirts or medium-weight fabric offcuts.",
+    "outcomes": ["Lay out contrasting fabrics", "Build a simple tote body", "Reinforce the handles"],
+    "image": "/images/products/color-story-tote.webp"
+  }
+]

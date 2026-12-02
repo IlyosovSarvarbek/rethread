@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "jeans-to-denim-bag",
+    "name": "Jeans into a denim bag",
+    "description": "A worn pair of jeans becomes the starting point for an indigo shoulder bag.",
+    "story": "This concept uses the wider leg panels for the body, a back pocket for the interior, and visible topstitching to hold the new shape.",
+    "stages": [
+      { "label": "Original", "caption": "A pair of unworn blue jeans.", "src": "/images/stories/old-jeans.webp", "alt": "Folded worn indigo jeans" },
+      { "label": "Cut & stitch", "caption": "Plan the panels and sew the reclaimed denim.", "src": "/images/stories/cut-and-stitch.webp", "alt": "Denim scraps and sewing tools on a worktable" },
+      { "label": "Second life", "caption": "An indigo bag made for everyday use.", "src": "/images/stories/denim-bag.webp", "alt": "Reclaimed indigo shoulder bag" }
+    ]
+  },
+  {
+    "slug": "shirts-to-patchwork-tote",
+    "name": "Shirts into a patchwork tote",
+    "description": "Unworn shirts form a new color palette for an everyday tote.",
+    "story": "The concept starts by choosing cotton in complementary shades, then building a patchwork panel around a reinforced handle and lining.",
+    "stages": [
+      { "label": "Original", "caption": "Colorful shirts waiting to be worn again.", "src": "/images/stories/colorful-shirts.webp", "alt": "Unworn shirts in mustard, forest green and red" },
+      { "label": "Second life", "caption": "A patchwork tote with contrasting reclaimed panels.", "src": "/images/products/color-story-tote.webp", "alt": "Colorful patchwork tote with black handles" }
+    ]
+  },
+  {
+    "slug": "jacket-to-patchwork-look",
+    "name": "A jacket made personal",
+    "description": "A denim jacket remixed with contrast panels and visible stitching.",
+    "story": "This design study keeps the familiar proportions of a denim jacket, adds bold panels at the shoulders and gives old fabric scraps a distinctive new use.",
+    "stages": [
+      { "label": "Original", "caption": "A plain denim jacket, ready for a new look.", "src": "/images/stories/plain-denim-jacket.webp", "alt": "Plain faded indigo jacket on a worktable" },
+      { "label": "Second life", "caption": "The finished look in a new mix of colors.", "src": "/images/products/reborn-denim-jacket.webp", "alt": "Denim jacket with colorful reclaimed patchwork" }
+    ]
+  }
+]

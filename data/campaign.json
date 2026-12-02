@@ -1,0 +1,5 @@
+[
+  { "title": "A family jacket", "description": "Imagine an inherited jacket adjusted to fit a new generation.", "image": "/images/products/reworked-jacket.webp", "story": "jacket-to-patchwork-look" },
+  { "title": "The favourite jeans", "description": "A well-worn pair becomes the inspiration for an everyday bag.", "image": "/images/stories/denim-bag.webp", "story": "jeans-to-denim-bag" },
+  { "title": "The shirts in the back", "description": "Unworn colors come together in a patchwork tote.", "image": "/images/products/color-story-tote.webp", "story": "shirts-to-patchwork-tote" }
+]

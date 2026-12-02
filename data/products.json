@@ -1,0 +1,324 @@
+[
+  {
+    "id": "RT-001",
+    "slug": "second-story-tote",
+    "name": "The Second Story Tote",
+    "category": "Tote bags",
+    "price": 18,
+    "currency": "USD",
+    "available": true,
+    "badge": "ONE OF A KIND",
+    "featured": false,
+    "description": "A roomy canvas tote with contrast denim panels and a soft, worn-in handle.",
+    "materials": "Reclaimed canvas and denim",
+    "size": "36 × 40 cm",
+    "previousLife": "Canvas offcuts and worn denim.",
+    "story": "Contrasting offcuts form the front pocket and main panels.",
+    "care": "Hand wash cold with mild soap and air dry. Avoid bleach and high heat.",
+    "personalization": "",
+    "beforeImage": null,
+    "images": [
+      {
+        "src": "/images/products/second-story-tote.webp",
+        "alt": "The Second Story Tote, illustrative front view",
+        "caption": "Front view"
+      }
+    ]
+  },
+  {
+    "id": "RT-002",
+    "slug": "reborn-denim-jacket",
+    "name": "The Reborn Denim Jacket",
+    "category": "Denim jackets",
+    "price": 35,
+    "currency": "USD",
+    "available": true,
+    "badge": "CUSTOMIZED",
+    "featured": true,
+    "description": "An oversized denim jacket remixed with bold patches and visible stitching.",
+    "materials": "Reclaimed denim and cotton",
+    "size": "Relaxed unisex M",
+    "previousLife": "A plain denim jacket.",
+    "story": "Colorful patches give the shoulders and sleeves a fresh rhythm.",
+    "care": "Hand wash cold with mild soap and air dry. Avoid bleach and high heat.",
+    "personalization": "Initials or a small stitched detail can be requested.",
+    "beforeImage": null,
+    "images": [
+      {
+        "src": "/images/products/reborn-denim-jacket.webp",
+        "alt": "The Reborn Denim Jacket, illustrative front view",
+        "caption": "Front view"
+      }
+    ]
+  },
+  {
+    "id": "RT-003",
+    "slug": "everyday-denim-bag",
+    "name": "The Everyday Denim Bag",
+    "category": "Bags",
+    "price": 22,
+    "currency": "USD",
+    "available": true,
+    "badge": "ONE OF A KIND",
+    "featured": true,
+    "description": "A small indigo shoulder bag with contrast seams and an easy everyday shape.",
+    "materials": "Reclaimed denim and cotton lining",
+    "size": "29 × 21 × 7 cm",
+    "previousLife": "A worn pair of blue jeans.",
+    "story": "The larger leg panels are cut into a bag, and a pocket is reused inside.",
+    "care": "Hand wash cold with mild soap and air dry. Avoid bleach and high heat.",
+    "personalization": "",
+    "beforeImage": null,
+    "images": [
+      {
+        "src": "/images/products/everyday-denim-bag.webp",
+        "alt": "The Everyday Denim Bag, illustrative front view",
+        "caption": "Front view"
+      }
+    ]
+  },
+  {
+    "id": "RT-004",
+    "slug": "bloom-embroidered-shirt",
+    "name": "The Bloom Embroidered Shirt",
+    "category": "Embroidered clothing",
+    "price": 20,
+    "currency": "USD",
+    "available": true,
+    "badge": "HAND EMBROIDERED",
+    "featured": true,
+    "description": "A soft cotton shirt with small embroidered flowers.",
+    "materials": "Reclaimed cotton, embroidery thread",
+    "size": "Relaxed unisex S",
+    "previousLife": "An unadorned cotton shirt.",
+    "story": "Hand embroidery gives simple shirting a new focal point.",
+    "care": "Hand wash cold with mild soap and air dry. Avoid bleach and high heat.",
+    "personalization": "Initials or a small stitched detail can be requested.",
+    "beforeImage": null,
+    "images": [
+      {
+        "src": "/images/products/bloom-embroidered-shirt.webp",
+        "alt": "The Bloom Embroidered Shirt, illustrative front view",
+        "caption": "Front view"
+      }
+    ]
+  },
+  {
+    "id": "RT-005",
+    "slug": "patchwork-pouch",
+    "name": "The Patchwork Pouch",
+    "category": "Accessories",
+    "price": 8,
+    "currency": "USD",
+    "available": true,
+    "badge": "RECLAIMED",
+    "featured": true,
+    "description": "A zip pouch for the little things that get lost in a bigger bag.",
+    "materials": "Mixed reclaimed cotton",
+    "size": "19 × 11 cm",
+    "previousLife": "Small leftover fabric cuts.",
+    "story": "Fabric remnants are patched into a useful zip pouch.",
+    "care": "Hand wash cold with mild soap and air dry. Avoid bleach and high heat.",
+    "personalization": "",
+    "beforeImage": null,
+    "images": [
+      {
+        "src": "/images/products/patchwork-pouch.webp",
+        "alt": "The Patchwork Pouch, illustrative front view",
+        "caption": "Front view"
+      }
+    ]
+  },
+  {
+    "id": "RT-006",
+    "slug": "color-story-tote",
+    "name": "The Color Story Tote",
+    "category": "Tote bags",
+    "price": 16,
+    "currency": "USD",
+    "available": true,
+    "badge": "FEATURED",
+    "featured": true,
+    "description": "A colorful handmade tote created from reclaimed fabrics, bringing forgotten materials together in an expressive patchwork design. Practical, reusable and full of character.",
+    "materials": "Reclaimed cotton shirting in mustard, forest green, terracotta, brown and black",
+    "size": "38 × 42 cm with reinforced shoulder straps",
+    "previousLife": "Unworn colorful cotton shirts.",
+    "story": "Panels in five earthy colors are cut, rearranged and stitched into an everyday carryall.",
+    "care": "Hand wash cold with mild soap and air dry. Avoid bleach and high heat.",
+    "personalization": "Initials or a small stitched detail can be requested.",
+    "beforeImage": "/images/stories/colorful-shirts.webp",
+    "images": [
+      {
+        "src": "/images/products/color-story-tote.webp",
+        "alt": "The Color Story Tote, illustrative front view",
+        "caption": "Front view"
+      },
+      {
+        "src": "/images/stories/patchwork-detail.webp",
+        "alt": "Close-up of colorful patchwork and stitching",
+        "caption": "Stitching study"
+      },
+      {
+        "src": "/images/stories/colorful-shirts.webp",
+        "alt": "Unworn cotton shirts in muted warm colors",
+        "caption": "Material study"
+      }
+    ]
+  },
+  {
+    "id": "RT-007",
+    "slug": "heritage-denim-backpack",
+    "name": "The Heritage Denim Backpack",
+    "category": "Bags",
+    "price": 28,
+    "currency": "USD",
+    "available": true,
+    "badge": "ONE OF A KIND",
+    "featured": false,
+    "description": "A compact backpack with deep indigo panels and a roomy front pocket.",
+    "materials": "Reclaimed denim and cotton lining",
+    "size": "29 × 36 × 11 cm",
+    "previousLife": "Unworn denim garments.",
+    "story": "Wide denim panels are layered for a structured silhouette.",
+    "care": "Hand wash cold with mild soap and air dry. Avoid bleach and high heat.",
+    "personalization": "",
+    "beforeImage": null,
+    "images": [
+      {
+        "src": "/images/products/heritage-denim-backpack.webp",
+        "alt": "The Heritage Denim Backpack, illustrative front view",
+        "caption": "Front view"
+      }
+    ]
+  },
+  {
+    "id": "RT-008",
+    "slug": "signature-crossbody",
+    "name": "The Signature Crossbody",
+    "category": "Bags",
+    "price": 19,
+    "currency": "USD",
+    "available": true,
+    "badge": "RECLAIMED",
+    "featured": true,
+    "description": "An easy crossbody with a compact profile and expressive reclaimed details.",
+    "materials": "Reclaimed textiles",
+    "size": "22 × 17 × 6 cm",
+    "previousLife": "Leftover denim and fabric panels.",
+    "story": "The panels are reworked into a hands-free bag.",
+    "care": "Hand wash cold with mild soap and air dry. Avoid bleach and high heat.",
+    "personalization": "",
+    "beforeImage": null,
+    "images": [
+      {
+        "src": "/images/products/signature-crossbody.webp",
+        "alt": "The Signature Crossbody, illustrative front view",
+        "caption": "Front view"
+      }
+    ]
+  },
+  {
+    "id": "RT-009",
+    "slug": "reworked-jacket",
+    "name": "The Reworked Jacket",
+    "category": "Denim jackets",
+    "price": 30,
+    "currency": "USD",
+    "available": false,
+    "badge": "ARCHIVE",
+    "featured": false,
+    "description": "A faded denim jacket with small floral updates. An archive sample for custom projects.",
+    "materials": "Reclaimed denim and cotton thread",
+    "size": "Relaxed unisex M",
+    "previousLife": "A worn denim jacket.",
+    "story": "Visible mending and floral accents celebrate the original denim.",
+    "care": "Hand wash cold with mild soap and air dry. Avoid bleach and high heat.",
+    "personalization": "Initials or a small stitched detail can be requested.",
+    "beforeImage": null,
+    "images": [
+      {
+        "src": "/images/products/reworked-jacket.webp",
+        "alt": "The Reworked Jacket, illustrative front view",
+        "caption": "Front view"
+      }
+    ]
+  },
+  {
+    "id": "RT-010",
+    "slug": "initials-cap",
+    "name": "The Initials Cap",
+    "category": "Accessories",
+    "price": 12,
+    "currency": "USD",
+    "available": true,
+    "badge": "CUSTOMIZABLE",
+    "featured": false,
+    "description": "A warm neutral cap with space for a small embroidered monogram.",
+    "materials": "Reclaimed cotton",
+    "size": "Adjustable adult fit",
+    "previousLife": "Unused cotton fabric.",
+    "story": "Fabric is cut into a simple cap shape and finished with stitched initials.",
+    "care": "Hand wash cold with mild soap and air dry. Avoid bleach and high heat.",
+    "personalization": "Initials or a small stitched detail can be requested.",
+    "beforeImage": null,
+    "images": [
+      {
+        "src": "/images/products/initials-cap.webp",
+        "alt": "The Initials Cap, illustrative front view",
+        "caption": "Front view"
+      }
+    ]
+  },
+  {
+    "id": "RT-011",
+    "slug": "everyday-fabric-pouch",
+    "name": "The Everyday Fabric Pouch",
+    "category": "Accessories",
+    "price": 7,
+    "currency": "USD",
+    "available": true,
+    "badge": "RECLAIMED",
+    "featured": false,
+    "description": "A soft fabric pouch with enough room for keys, cards or sewing supplies.",
+    "materials": "Mixed reclaimed cotton",
+    "size": "17 × 10 cm",
+    "previousLife": "Small fabric offcuts.",
+    "story": "Smaller pieces come together in a lined zip pouch.",
+    "care": "Hand wash cold with mild soap and air dry. Avoid bleach and high heat.",
+    "personalization": "",
+    "beforeImage": null,
+    "images": [
+      {
+        "src": "/images/products/everyday-fabric-pouch.webp",
+        "alt": "The Everyday Fabric Pouch, illustrative front view",
+        "caption": "Front view"
+      }
+    ]
+  },
+  {
+    "id": "RT-012",
+    "slug": "personal-story-shirt",
+    "name": "The Personal Story Shirt",
+    "category": "Embroidered clothing",
+    "price": 24,
+    "currency": "USD",
+    "available": true,
+    "badge": "CUSTOMIZABLE",
+    "featured": false,
+    "description": "A reclaimed cotton shirt ready to carry your own embroidered motif.",
+    "materials": "Reclaimed cotton and embroidery thread",
+    "size": "Relaxed unisex M",
+    "previousLife": "A plain cotton shirt.",
+    "story": "The collar or pocket becomes a canvas for a personal motif.",
+    "care": "Hand wash cold with mild soap and air dry. Avoid bleach and high heat.",
+    "personalization": "Initials or a small stitched detail can be requested.",
+    "beforeImage": null,
+    "images": [
+      {
+        "src": "/images/products/personal-story-shirt.webp",
+        "alt": "The Personal Story Shirt, illustrative front view",
+        "caption": "Front view"
+      }
+    ]
+  }
+]
