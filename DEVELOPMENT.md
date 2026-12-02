@@ -16,3 +16,5 @@ The feature branch builds on the existing Next.js 16.4.6 and React 19.3 applicat
 The six HTML files under `design/` are the visual references. The design system mentions component sheets, which were absent from the checkout. The desktop home and detail exports embed the same Signature Crossbody image. Most other photos point to Google-hosted Stitch assets. The Cloud network returned HTTP 403 for that host. The site will use the embedded photograph and local illustrative alternatives, with original references left in place.
 
 Space Grotesk, Manrope, Cormorant Garamond and Space Mono will be served locally. The Cloud machine also denied Google Fonts requests, so the build uses no remote font downloads.
+
+- Motion foundation. Added scoped GSAP animation, Lenis synchronization, masked hero type, layered parallax and a reduced-motion mode.

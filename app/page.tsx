@@ -1,3 +1,4 @@
+import LandingMotion from "@/components/animations/landing-motion";
 import {
   CampaignPreview, Collection, Community, Forgotten, Hero, Offerings,
   Personalization, Process, Transformation, WorkshopPreview,
@@ -7,7 +8,7 @@ import "@/components/shop/cards.css";
 
 export default function Home() {
   return (
-    <div className="landing">
+    <LandingMotion>
       <Hero />
       <Forgotten />
       <Transformation />
@@ -18,6 +19,6 @@ export default function Home() {
       <WorkshopPreview />
       <CampaignPreview />
       <Community />
-    </div>
+    </LandingMotion>
   );
 }
