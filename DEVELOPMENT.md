@@ -21,3 +21,5 @@ Space Grotesk, Manrope, Cormorant Garamond and Space Mono will be served locally
 - Scroll storytelling. Added pinned desktop transformation and collection timelines with progress indicators, staged offering entrances, and campaign collage assembly. Mobile and reduced-motion layouts use native scrolling.
 - First browser pass. Checked key routes at 1440, 1280, 768, 390 and 360 pixels. Applied compact mobile filters, paired gallery previews and correct HTTP 404 handling for unknown catalogue and studio slugs.
 - Motion refinement. Added word masks, a mouse-only hero CTA effect, disclosure transitions and consistent desktop section geometry before motion mounts.
+
+- Final QA. Verified the clean install, production build, TypeScript, ESLint and all 13 Chromium tests. A separate build with a test username verified the configured Telegram link without sending a message. Made the mobile transformation strip keyboard-scrollable.

@@ -93,7 +93,7 @@ export function Transformation() {
             {transformations.map(({ slug, name }) => <Link key={slug} href={`/transformations/${slug}`}>{name} <ArrowUpRight size={13} aria-hidden="true" /></Link>)}
           </div>
         </div>
-        <div className="stage-grid">
+        <div className="stage-grid" role="region" aria-label="Transformation stages" tabIndex={0}>
           {story.stages.map(({ label, caption, src, alt }, index) => (
             <figure key={label} className="stage" data-stage>
               <figcaption>
