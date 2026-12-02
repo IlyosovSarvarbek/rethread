@@ -1,0 +1,232 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — RE:THREAD (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-canvas': '#F5F1E8',
+        'soft-off-white': '#FAF9F5',
+        'forest-green': '#263D31',
+        'on-forest-green': '#FAF9F5',
+        'charcoal': '#20201E',
+        'on-charcoal': '#F5F1E8',
+        'denim-blue': '#405B78',
+        'on-denim-blue': '#FFFFFF',
+        'mustard': '#D9AB43',
+        'on-mustard': '#261A00',
+        'terracotta': '#AD4F3E',
+        'on-terracotta': '#FFFFFF',
+        'olive': '#78865B',
+        'on-olive': '#121B01',
+        'warm-brown': '#8B6C50',
+        'on-warm-brown': '#FFFFFF',
+        'primary': '#263D31',
+        'on-primary': '#FAF9F5',
+        'secondary': '#405B78',
+        'on-secondary': '#FFFFFF',
+        'tertiary': '#AD4F3E',
+        'on-tertiary': '#FFFFFF',
+        'surface': '#F5F1E8',
+        'surface-container-low': '#FAF9F5',
+        'surface-container': '#EBE5D8',
+        'surface-container-high': '#E2DACB',
+        'on-surface': '#20201E',
+        'on-surface-variant': '#484740',
+        'outline': '#797770',
+        'outline-variant': '#CAC6BE',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'editorial': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'editorial-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'editorial-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'editorial-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['12px', { lineHeight: '18px', letterSpacing: '0.75px', fontWeight: '400' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '320ms',
+        'editorial-reveal': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'editorial-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'editorial-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&amp;family=Manrope:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-warm-canvas text-on-surface antialiased">
+
+  <!-- MOBILE HEADER -->
+  <header class="sticky top-0 z-40 bg-warm-canvas border-b border-outline-variant px-5 h-16 flex items-center justify-between">
+    <a href="#" class="font-display text-headline-sm tracking-tight text-charcoal">
+      RE<span class="text-terracotta font-mono">:</span>THREAD
+    </a>
+    <button type="button" onclick="toggleFilterSheet()" class="inline-flex items-center gap-1.5 px-3 py-2 border border-outline-variant bg-soft-off-white font-mono text-mono-md text-charcoal rounded-sm">
+      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">tune</span>
+      <span>Filter</span>
+    </button>
+  </header>
+
+  <main class="min-h-[884px] px-5 py-6 flex flex-col gap-6" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <div class="flex flex-col gap-2">
+      <h1 class="font-display text-display-md-mobile text-charcoal uppercase">THE COLLECTION</h1>
+      <p class="font-body text-body-sm text-on-surface-variant">Unique pieces, reclaimed materials and entirely new possibilities.</p>
+    </div>
+
+    <!-- SEARCH & COMPACT CATEGORY PILLS -->
+    <div class="flex flex-col gap-3">
+      <input id="m-search" type="search" oninput="renderMobileProducts()" placeholder="Search pieces or ID..." class="w-full px-3 py-2.5 bg-soft-off-white border border-outline-variant rounded-sm font-body text-body-sm">
+      <div class="flex gap-2 overflow-x-auto pb-1">
+        <button type="button" onclick="setMobileCat(&#39;All&#39;)" class="m-cat shrink-0 px-3 py-1.5 bg-charcoal text-on-charcoal font-mono text-mono-md rounded-sm">All</button>
+        <button type="button" onclick="setMobileCat(&#39;Tote bags&#39;)" class="m-cat shrink-0 px-3 py-1.5 bg-soft-off-white border border-outline-variant text-charcoal font-mono text-mono-md rounded-sm">Tote bags</button>
+        <button type="button" onclick="setMobileCat(&#39;Denim jackets&#39;)" class="m-cat shrink-0 px-3 py-1.5 bg-soft-off-white border border-outline-variant text-charcoal font-mono text-mono-md rounded-sm">Denim jackets</button>
+        <button type="button" onclick="setMobileCat(&#39;Bags&#39;)" class="m-cat shrink-0 px-3 py-1.5 bg-soft-off-white border border-outline-variant text-charcoal font-mono text-mono-md rounded-sm">Bags</button>
+        <button type="button" onclick="setMobileCat(&#39;Accessories&#39;)" class="m-cat shrink-0 px-3 py-1.5 bg-soft-off-white border border-outline-variant text-charcoal font-mono text-mono-md rounded-sm">Accessories</button>
+      </div>
+    </div>
+
+    <div class="flex items-center justify-between font-mono text-mono-md text-outline">
+      <span id="m-count">12 PRODUCTS</span>
+      <span>ILLUSTRATIVE</span>
+    </div>
+
+    <!-- 2-COLUMN MOBILE PRODUCT GRID -->
+    <section id="m-grid" class="grid grid-cols-2 gap-3"></section>
+  </main>
+
+  <!-- MOBILE FILTER BOTTOM SHEET -->
+  <div id="filter-sheet" class="hidden fixed inset-0 z-50 bg-charcoal bg-opacity-50 flex items-end">
+    <div class="w-full bg-warm-canvas border-t border-charcoal p-6 flex flex-col gap-5">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-3">
+        <span class="font-headline text-headline-sm text-charcoal">Filter &amp; Sort</span>
+        <button type="button" onclick="toggleFilterSheet()" aria-label="Close filters" class="w-10 h-10 flex items-center justify-center border border-outline-variant bg-soft-off-white">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-2">
+        <label class="font-mono text-mono-md text-on-surface-variant">SORT BY PRICE</label>
+        <select id="m-sort" onchange="renderMobileProducts()" class="w-full py-2.5 px-3 bg-soft-off-white border border-outline-variant font-body text-body-md">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+        </select>
+      </div>
+      <button type="button" onclick="toggleFilterSheet()" class="w-full bg-forest-green text-on-forest-green py-3.5 rounded-sm font-label text-label-lg">Apply filters</button>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="03b305abd23ac59c===../../images/product_second_story_tote.jpg|||bbcf32c42bb96981===../../images/product_reborn_jacket.jpg|||de89488532c1a98e===../../images/product_everyday_denim_bag.jpg|||ce324b6517081dbe===../../images/product_bloom_shirt.jpg|||2ae9d3d718057623===../../images/product_patchwork_pouch.jpg|||0b9d236cac2d58bd===../../images/transform_b_after.jpg|||c7fe9fffe3058739===../../images/product_heritage_backpack.jpg|||e3a675658a6a8422===../../images/product_signature_crossbody.jpg|||49117dc87a7e021d===../../images/transform_c_after.jpg|||5286a7c179b35307===../../images/hero_textile_bag.jpg|||2ae9d3d718057623===../../images/product_patchwork_pouch.jpg|||ce324b6517081dbe===../../images/product_bloom_shirt.jpg">
+    const mProducts = [
+      { id: "RT-001", name: "Second Story Tote", category: "Tote bags", price: 18, img: "https://lh3.googleusercontent.com/aida/ALJJyrAH3RLWQAUhq_zno4anYzCu41FWOov7wfNSqo6IOG2rbebHT7w8HLYxgFsNKdDVVDpd_eu9zsqY_lgyZsXNmRYnhncRfY3BT2Mt34OSeouMFKswp_PGUlYynjnZL-uj9QHccia-wADKAzsQ2ibtn1eKK_l5KaKGagD4IZRW2v7WL-Ept2Zbnqq326D_dswCH5OEzD1kt99yYAA75Pb0VhOs31rtNgMfkW2u3SARe4AUZxlJaoLNBrl0tAfAkJMOT2QxEA" },
+      { id: "RT-002", name: "Reborn Denim Jacket", category: "Denim jackets", price: 35, img: "https://lh3.googleusercontent.com/aida/ALJJyrC-YXtSY_jv0keoUtznLYJmVuB0XLneHBuv6JV9ZFCSMPuMQTYBPBH2RDWR14nL8vU0cgCjtEF14L2XGbLe-sIWEOcYlK3D4zgOhqKJiGFixUV0ZOcQI6qmdovWiXau-cHc4Xwh9KcebLitOy3bwgvolrLXlo_dClsZAuM3Q4JJxeEoUWGMiLuEDocQwlB6IaSyE25zUSVJnXA99rDhelkrqtkG9lNjbteFWwgC1muQshPMBnFmksnvtK7jySYI" },
+      { id: "RT-003", name: "Everyday Denim Bag", category: "Bags", price: 22, img: "https://lh3.googleusercontent.com/aida/ALJJyrBZ4mPhwaZnCnQmSDVB29MEDKm3S9Xmh5gtaiDP9MQLCf6BcGeYFeDzSmUO9buV59DSKwZLuhK6JQ6gXNZmCnXJRxDtGHkhBzSK75g3j2ZukVpLqXCQy3hL5daqk25nYL3yWks29FTSDMYukjgS7SUIGDObqC5ygeXZocWURnyNe9XrQFZqAi1h4kjk09gkuWZKBxWff_2FiPARBs-lM2HuBsIp9zLUK9bbwEe7RMWpD8065Ajz8Klw4Pftd4UMIPN3Hw" },
+      { id: "RT-004", name: "Bloom Shirt", category: "Embroidered clothing", price: 20, img: "https://lh3.googleusercontent.com/aida/ALJJyrD-0IxfvM8CDXO_LtQHFMgM1xjG9zbPqWIxsjwUwzl54v0DZ5sv-XwMOKtjJOdz2Pot2IFh8qkHd9wUubmTt42RFCA34t4ps5lIDnp7qfhaBURGYeyjv4yM3JN9ZswJPWnQ1o9MG4hIMXrvhb0RN11BCXT6EbVbyQuhl8o4qsaIoYBjlbSjyXoa1TLDHmlu14O8Q1-TbGD36eXo-Q2n7UbGYkPpnTf7wXE1k7A-wMNzMkbe7cP4ezGFqxfm" },
+      { id: "RT-005", name: "Patchwork Pouch", category: "Accessories", price: 8, img: "https://lh3.googleusercontent.com/aida/ALJJyrA456b8PIGgpLuxdKhsdkGV5QVauGXj9s1wcU3wuVCHVhVoz7PGbzFsjoBGieh7BANfd4RMJDzPYfg2Z61svMvM1wlkk22VshlNk9aFhXsKBSAPHcZi1N7jeFmudJGoQHI2gyIWqgAeF_7TXCrAaC0T9Dp-cv2BWxaAjbEEINxWom0arllSUJXTzc5BnrDcns3x8x22gx-e4Ibaq22-V8w469LZkO5WxjvE4LlqRDbDvRAjLQK5tAnjGFu5kh9J9g" },
+      { id: "RT-006", name: "Color Story Tote", category: "Tote bags", price: 16, img: "https://lh3.googleusercontent.com/aida/ALJJyrDsrelvLHMw1kM8tUgJQ_wLsUw3YYitzJlo5q8bGX6McuSDbIn4r0vXLthgovTOjjrhxgiHY6FI-pZ1ARsfJPCeFaNllEP08sTUHtwWM_wFOSDFthhC4nhzQHQGGUJ4RMSikuL5htNz15xsgc7ugIUBvrIccvc3CtzpOpr-U8m2z9QgC9-1SLG1D6jrYB_vIw_--xo8OOUIq2WQ1wq-1JY4BX6Tjyc-LZNQxk3_QVMIut4gaDnVgjVJSA" },
+      { id: "RT-007", name: "Heritage Backpack", category: "Bags", price: 28, img: "https://lh3.googleusercontent.com/aida/ALJJyrCyBzrzUBnK2e2orYOLfGUT0IfR-WWsoESNS77cyfn8pZenVO1nQG70Wr0gO-9rJefRj1LeFckyG_gk-HG76I1NShmQA-lHx4hfEnB_SmrK8Tez672dDjFiH7TooSkIVJSiy6QZYiGkJUMBonjk6UyxrX4xXKUtI7VgyChExoPrp7XH81N98u18hVEh5rhnXfWLo4CFXHX5jF7M3MX_REDPzguk_BXeCDoqq2CzHSYtP1S9-OL5ILAOHJ4ZX-00_m_z" },
+      { id: "RT-008", name: "Signature Crossbody", category: "Bags", price: 19, img: "https://lh3.googleusercontent.com/aida/ALJJyrAZMGCw5xFUCNmRtJm7QLTgP28_QHaHgZbM5izl0lnIui-y_PmQqI53oe3a5yL1Bn29A_95fomKSyNKjE1EfReNTj8o-JuwjmMePx9zFdG6w__AYuBE0Iftazf4uVSJdCd1WyQuDacSrpUfExR2UI5k-b3_AFHYmq3IxH5joAMTMQ1dxEgCswilpTYdZhaBTLvdW1ScJxracABaXccF1gq0wULHDGKvnBu3rR5eB1G5Gu1JCn8YzoXo1j33wLHGSDH9yBY" },
+      { id: "RT-009", name: "Reworked Jacket", category: "Denim jackets", price: 30, img: "https://lh3.googleusercontent.com/aida/ALJJyrCPsiTLclZiNDqdPhapppPYwvWTb9mioDOlljGqagl98kR7lE8VkULa4VTFeimHc1W9__xwTg52p7ZEegdjsyI9LTQblqXGAnhetb_htY1-0AjTR2Z5-Vt8teDU_Uls702JQHWluNtnKacwqHmjit60E0hsp8Rb_oiFRgs68y0r1oV8Ds_etGm-jzITURuEFtFXk1hveHyPBbmRvRgrMWZ9leK06T3_LF1OQhHaEf4BS5My2SkssA3EOg" },
+      { id: "RT-010", name: "Initials Cap", category: "Accessories", price: 12, img: "https://lh3.googleusercontent.com/aida/ALJJyrB1-2JEBx4Xh94Othutf0PvSCv-a_CyAWmYWZPXnxneqrAQqOeoHa2CIZGs8s46vcUan2F4en9adDA6uo4T9vcX59QhggI4idvKq8pEkMaZGplNq0OgcbCSkZ9EbPyG2eDrDDJm0mKuJg6H3Ttj9Kv72swNwv8XAKcWr7Z36d47ppOfmQ7p-r_tSTkyZVciNdMVExJpThC_7r1QzFnjlQn1tgMCjKibBo-cVFuG2kYgcNWi1p5D9vyRGw" },
+      { id: "RT-011", name: "Everyday Pouch", category: "Accessories", price: 7, img: "https://lh3.googleusercontent.com/aida/ALJJyrA456b8PIGgpLuxdKhsdkGV5QVauGXj9s1wcU3wuVCHVhVoz7PGbzFsjoBGieh7BANfd4RMJDzPYfg2Z61svMvM1wlkk22VshlNk9aFhXsKBSAPHcZi1N7jeFmudJGoQHI2gyIWqgAeF_7TXCrAaC0T9Dp-cv2BWxaAjbEEINxWom0arllSUJXTzc5BnrDcns3x8x22gx-e4Ibaq22-V8w469LZkO5WxjvE4LlqRDbDvRAjLQK5tAnjGFu5kh9J9g" },
+      { id: "RT-012", name: "Personal Story Shirt", category: "Embroidered clothing", price: 24, img: "https://lh3.googleusercontent.com/aida/ALJJyrD-0IxfvM8CDXO_LtQHFMgM1xjG9zbPqWIxsjwUwzl54v0DZ5sv-XwMOKtjJOdz2Pot2IFh8qkHd9wUubmTt42RFCA34t4ps5lIDnp7qfhaBURGYeyjv4yM3JN9ZswJPWnQ1o9MG4hIMXrvhb0RN11BCXT6EbVbyQuhl8o4qsaIoYBjlbSjyXoa1TLDHmlu14O8Q1-TbGD36eXo-Q2n7UbGYkPpnTf7wXE1k7A-wMNzMkbe7cP4ezGFqxfm" }
+    ];
+    let mCat = "All";
+
+    function toggleFilterSheet() {
+      document.getElementById("filter-sheet").classList.toggle("hidden");
+    }
+
+    function setMobileCat(cat) {
+      mCat = cat;
+      document.querySelectorAll(".m-cat").forEach(b => {
+        b.className = b.textContent.trim() === cat
+          ? "m-cat shrink-0 px-3 py-1.5 bg-charcoal text-on-charcoal font-mono text-mono-md rounded-sm"
+          : "m-cat shrink-0 px-3 py-1.5 bg-soft-off-white border border-outline-variant text-charcoal font-mono text-mono-md rounded-sm";
+      });
+      renderMobileProducts();
+    }
+
+    function renderMobileProducts() {
+      const q = document.getElementById("m-search").value.toLowerCase().trim();
+      const sort = document.getElementById("m-sort").value;
+      let list = mProducts.filter(p => (mCat === "All" || p.category === mCat) && (!q || p.name.toLowerCase().includes(q) || p.id.toLowerCase().includes(q)));
+      if (sort === "price-asc") list.sort((a, b) => a.price - b.price);
+      if (sort === "price-desc") list.sort((a, b) => b.price - a.price);
+
+      document.getElementById("m-count").textContent = `${list.length} PRODUCTS`;
+      document.getElementById("m-grid").innerHTML = list.map(p => `
+        <a href="#product-${p.id}" class="bg-soft-off-white border border-outline-variant p-2 flex flex-col gap-2">
+          <img src="${p.img}" alt="${p.name}" class="w-full aspect-[3/4] object-cover">
+          <div class="flex justify-between font-mono text-mono-md text-outline"><span>${p.id}</span><span class="text-charcoal font-bold tabular-nums">$${p.price}</span></div>
+          <h3 class="font-title text-title-md text-charcoal">${p.name}</h3>
+        </a>
+      `).join("");
+    }
+    renderMobileProducts();
+  </script>
+
+
+</body></html>

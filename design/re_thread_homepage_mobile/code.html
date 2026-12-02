@@ -1,0 +1,320 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RE:THREAD — Give old things a new story (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-canvas': '#F5F1E8',
+        'soft-off-white': '#FAF9F5',
+        'forest-green': '#263D31',
+        'on-forest-green': '#FAF9F5',
+        'charcoal': '#20201E',
+        'on-charcoal': '#F5F1E8',
+        'denim-blue': '#405B78',
+        'on-denim-blue': '#FFFFFF',
+        'mustard': '#D9AB43',
+        'on-mustard': '#261A00',
+        'terracotta': '#AD4F3E',
+        'on-terracotta': '#FFFFFF',
+        'olive': '#78865B',
+        'on-olive': '#121B01',
+        'warm-brown': '#8B6C50',
+        'on-warm-brown': '#FFFFFF',
+        'primary': '#263D31',
+        'on-primary': '#FAF9F5',
+        'secondary': '#405B78',
+        'on-secondary': '#FFFFFF',
+        'tertiary': '#AD4F3E',
+        'on-tertiary': '#FFFFFF',
+        'surface': '#F5F1E8',
+        'surface-container-low': '#FAF9F5',
+        'surface-container': '#EBE5D8',
+        'surface-container-high': '#E2DACB',
+        'on-surface': '#20201E',
+        'on-surface-variant': '#484740',
+        'outline': '#797770',
+        'outline-variant': '#CAC6BE',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'editorial': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'editorial-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'editorial-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'editorial-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['12px', { lineHeight: '18px', letterSpacing: '0.75px', fontWeight: '400' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '320ms',
+        'editorial-reveal': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'editorial-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'editorial-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&amp;family=Manrope:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-warm-canvas text-on-surface antialiased">
+
+  <!-- MOBILE HEADER -->
+  <header class="sticky top-0 z-40 bg-warm-canvas border-b border-outline-variant px-5 h-16 flex items-center justify-between">
+    <a href="#top" class="font-display text-headline-sm tracking-tight text-charcoal flex items-center">
+      <span>RE</span><span class="text-terracotta font-mono">:</span><span>THREAD</span>
+    </a>
+    <button type="button" onclick="toggleMobileMenu()" aria-label="Open menu" class="inline-flex items-center justify-center w-11 h-11 border border-outline-variant bg-soft-off-white text-charcoal rounded-sm">
+      <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+    </button>
+  </header>
+
+  <!-- FULL-SCREEN EDITORIAL MOBILE MENU OVERLAY -->
+  <div id="mobile-menu" class="hidden fixed inset-0 z-50 bg-forest-green text-on-forest-green p-6 flex flex-col justify-between overflow-y-auto">
+    <div class="flex items-center justify-between border-b border-on-forest-green border-opacity-20 pb-4">
+      <span class="font-display text-headline-sm">RE<span class="text-mustard font-mono">:</span>THREAD</span>
+      <button type="button" onclick="toggleMobileMenu()" aria-label="Close menu" class="w-11 h-11 border border-on-forest-green flex items-center justify-center rounded-sm">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </div>
+
+    <nav class="flex flex-col gap-4 py-6">
+      <a href="#collection" onclick="toggleMobileMenu()" class="font-display text-display-md-mobile uppercase">Shop</a>
+      <a href="#offerings" onclick="toggleMobileMenu()" class="font-display text-display-md-mobile uppercase">Services</a>
+      <a href="#make-it-yours" onclick="toggleMobileMenu()" class="font-display text-display-md-mobile uppercase">Transform</a>
+      <a href="#workshops" onclick="toggleMobileMenu()" class="font-display text-display-md-mobile uppercase">Workshops</a>
+      <a href="#my-second-story" onclick="toggleMobileMenu()" class="font-display text-display-md-mobile text-mustard uppercase">#MySecondStory</a>
+      <a href="#our-story" onclick="toggleMobileMenu()" class="font-display text-display-md-mobile uppercase">Our Story</a>
+    </nav>
+
+    <div class="flex flex-col gap-4 border-t border-on-forest-green border-opacity-20 pt-5">
+      <div class="flex items-center gap-4">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1-2JEBx4Xh94Othutf0PvSCv-a_CyAWmYWZPXnxneqrAQqOeoHa2CIZGs8s46vcUan2F4en9adDA6uo4T9vcX59QhggI4idvKq8pEkMaZGplNq0OgcbCSkZ9EbPyG2eDrDDJm0mKuJg6H3Ttj9Kv72swNwv8XAKcWr7Z36d47ppOfmQ7p-r_tSTkyZVciNdMVExJpThC_7r1QzFnjlQn1tgMCjKibBo-cVFuG2kYgcNWi1p5D9vyRGw" alt="RE:THREAD campaign piece" class="w-16 h-20 object-cover border border-on-forest-green">
+        <p class="font-editorial italic text-editorial-md">Give old things a new story.</p>
+      </div>
+      <div class="flex gap-5 font-mono text-mono-md text-mustard">
+        <a href="#contact">Telegram ↗</a>
+        <a href="#contact">Instagram ↗</a>
+        <a href="#contact">TikTok ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="top" class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- SCENE 01 — INTRO STRIP -->
+    <div class="bg-forest-green text-on-forest-green px-5 py-3 flex items-center justify-between">
+      <span class="font-editorial italic text-body-md">A new story begins.</span>
+      <span class="font-mono text-mono-md text-mustard">COLLECTION 001</span>
+    </div>
+
+    <!-- SCENE 02 — MOBILE HERO -->
+    <section class="px-5 py-8 flex flex-col gap-6 border-b border-outline-variant">
+      <span class="font-mono text-mono-md text-on-surface-variant uppercase">COLLECTION 001 — SECOND LIFE</span>
+      <h1 class="font-display text-display-xl-mobile text-charcoal uppercase text-balance">
+        OLD THREADS. <span class="font-editorial italic font-semibold lowercase text-terracotta">New stories.</span>
+      </h1>
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrAHK6DMrZyy3Csa00oGZRAP0uGoE-MY4mzafU38uZIkOqgUi4P6dSNxs3L8_B-9i8mZ5axjGwW4DYW_SHlLfwLurf9tr45zeoqEH9m0CJC6WK5st9UeL06C-PvBHBW__BTQtw46sLEAz8IQQFQruFPH2nLehiib8e_n3dGjnLdESMssp9UbuDbakU7y_lP8Thj_gvlMYZ3U91VFlN7YnXnM-Knw7g9kpHwx2RhMUOhkkuJ-BlebAaAR2bGEb-Vq" alt="Upcycled colorful patchwork denim jacket" class="w-full aspect-[3/4] object-cover border border-outline-variant">
+      <p class="font-body text-body-md text-on-surface-variant">
+        Transform the clothes you already own into something fashionable, personal and entirely new.
+      </p>
+      <div class="flex flex-col gap-3">
+        <a href="#collection" class="w-full text-center bg-forest-green text-on-forest-green py-3.5 px-5 rounded-sm font-label text-label-lg">Explore the collection ↗</a>
+        <a href="#make-it-yours" class="w-full text-center border border-charcoal text-charcoal py-3.5 px-5 rounded-sm font-label text-label-lg">Transform your clothes ↗</a>
+      </div>
+    </section>
+
+    <!-- SCENE 03 — FORGOTTEN WARDROBE -->
+    <section class="bg-charcoal text-on-charcoal px-5 py-12 flex flex-col gap-6 border-b border-outline-variant">
+      <h2 class="font-display text-display-md-mobile uppercase">WHAT ABOUT THE CLOTHES YOU NO LONGER WEAR?</h2>
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrB0oO4J4yUbQ2h7ceVVnGn4E5IO0DCQxnF-_K3VM6CBcVgXKTly0gThBaUIOzwfyqx3_wRIrSWrXSvKNVa6YTva0XcPtl8Y11zLbWNSFoq9qU3JvVQOxSLK8laiYkEX8iGPHJu1groHfbdv0Wn_TrEokPMrSPRJXJO_JelcpCOBvMQOSuaA2Pk4Eo3_qft8w53HFL8bcs6DooVnUZNV53yQfUOMLq3YtHqudGdCaMwDiKrXbHNLmgoJ5Mandg" alt="Old denim jeans and colorful shirts" class="w-full aspect-[4/3] object-cover border border-outline">
+      <div class="flex flex-col gap-2 border-l border-dashed border-outline pl-4">
+        <p class="font-body text-body-md text-outline-variant">Keep them.</p>
+        <p class="font-body text-body-md text-outline-variant">Throw them away.</p>
+        <p class="font-headline text-headline-lg-mobile text-mustard">Or give them a new story.</p>
+      </div>
+      <span class="font-mono text-mono-md text-mustard uppercase">SEE THE POSSIBILITY.</span>
+    </section>
+
+    <!-- SCENE 04 — TRANSFORMATION EXPERIENCE -->
+    <section class="px-5 py-12 flex flex-col gap-6 border-b border-outline-variant">
+      <span class="font-mono text-mono-md text-terracotta uppercase">01 / THE ART OF TRANSFORMATION</span>
+      <h2 class="font-display text-display-md-mobile text-charcoal uppercase">SAME MATERIAL. A DIFFERENT STORY.</h2>
+
+      <div class="flex flex-col gap-4">
+        <div class="bg-soft-off-white border border-outline-variant p-3 flex flex-col gap-2">
+          <span class="font-mono text-mono-md text-on-surface-variant">BEFORE — OLD JEANS</span>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDGheSE6M91T4qrPHfDbkFec0421nZyzwRixONjJPyg7jA7OZuQxysMTpJfkSBdUsMQlEiziniNyyf-7mGsmvivEpJn7156duTKxOupRbVl7C0aOHoEal8nLEl-c4c8lIeAXvebRjG36hIUqZ1Ia-r0JnImKyeIozLT7NmLyHlcZPslXGU4vc2wXzr13p8FrYh2LdWv_F04_VuN-RAcBiQgKHETMz6LU5gjLcHb0flKQEzOrI6MoKGYf9Vw" alt="Old pair of blue denim jeans" class="w-full aspect-square object-cover">
+        </div>
+        <div class="bg-soft-off-white border border-outline-variant p-3 flex flex-col gap-2">
+          <span class="font-mono text-mono-md text-denim-blue">PROCESS — CUT &amp; STITCH</span>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCyUzuW48lfaWTNzcQuBRiZXtjfEY3LUzEtANlc9ISqzKjix3IV_Lkiia--TmBTQAnWiMPMZDyeuAtQQOr1yDH_WVEoYxGy8AO_wC9fO4RT60nQ48vGlj-legn_NCSJIuUHmHDywZ-o1PLP7Bd3I4b6hfW8DMIu4_pcK0kWdJYimaAglY70Wqnf1fIIUtynyJ1LRTyP401bhSmJlHWoflNk41lZgRS8img4W6pqO9NpLrT1-CgLFZpq4TVceg" alt="Reclaimed denim pieces and stitching" class="w-full aspect-square object-cover">
+        </div>
+        <div class="bg-soft-off-white border border-forest-green p-3 flex flex-col gap-2">
+          <span class="font-mono text-mono-md text-forest-green font-bold">AFTER — DENIM BAG</span>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD7Wc_U4G6RboBhdQ2bZ71mhSmVI7mmelK3J3y7mphjxIbktYxzBR6zNwXkK92pS5aJbyctlYwA0JIRbfuE0JWtp1KZIBz4WzeQwceAjJrX3q-T0HAq-GGOe9qTHGrxWOeGxCizK9PvSvHun5QLw4mHyBM6yq30YhRV_utany59NS5rL_0Wb5Hz6MgrHDqUWmOFMrwdWXqUCBRPRQQ4K3QfVYe1b4Hmq8J0qgvMfe2D2s1ZB9aMn0Skijg" alt="Handcrafted denim shoulder bag" class="w-full aspect-square object-cover">
+        </div>
+      </div>
+      <a href="#make-it-yours" class="font-label text-label-lg text-forest-green underline">Explore more transformations ↗</a>
+    </section>
+
+    <!-- SCENE 05 — FIVE OFFERINGS -->
+    <section id="offerings" class="bg-surface-container-low px-5 py-12 flex flex-col gap-6 border-b border-outline-variant">
+      <span class="font-mono text-mono-md text-terracotta uppercase">02 / WHAT WE DO</span>
+      <h2 class="font-display text-display-md-mobile text-charcoal uppercase">FIVE WAYS TO REIMAGINE FASHION.</h2>
+
+      <div class="flex flex-col gap-4">
+        <div class="bg-denim-blue text-on-denim-blue p-5 flex flex-col gap-2">
+          <span class="font-mono text-mono-md opacity-80">01</span>
+          <h3 class="font-headline text-headline-sm">Customized denim jackets and bags</h3>
+          <p class="font-body text-body-sm opacity-90">Personalized denim with patches, colors, and embroidery.</p>
+        </div>
+        <div class="bg-mustard text-on-mustard p-5 flex flex-col gap-2">
+          <span class="font-mono text-mono-md opacity-80">02</span>
+          <h3 class="font-headline text-headline-sm">Handmade tote bags</h3>
+          <p class="font-body text-body-sm">Reusable bags crafted from reclaimed clothing and fabrics.</p>
+        </div>
+        <div class="bg-warm-brown text-on-warm-brown p-5 flex flex-col gap-2">
+          <span class="font-mono text-mono-md opacity-80">03</span>
+          <h3 class="font-headline text-headline-sm">Clothing repair and alterations</h3>
+          <p class="font-body text-body-sm opacity-90">Restore damaged garments and improve fit.</p>
+        </div>
+        <div class="bg-terracotta text-on-terracotta p-5 flex flex-col gap-2">
+          <span class="font-mono text-mono-md opacity-80">04</span>
+          <h3 class="font-headline text-headline-sm">Personalized embroidery</h3>
+          <p class="font-body text-body-sm opacity-90">Add initials, meaningful symbols, and custom art.</p>
+        </div>
+        <div class="bg-olive text-on-olive p-5 flex flex-col gap-2">
+          <span class="font-mono text-mono-md opacity-80">05</span>
+          <h3 class="font-headline text-headline-sm">DIY workshops</h3>
+          <p class="font-body text-body-sm">Bring your clothes and redesign them together.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 06 — FEATURED COLLECTION (2-COLUMN VERTICAL) -->
+    <section id="collection" class="px-5 py-12 flex flex-col gap-6 border-b border-outline-variant">
+      <span class="font-mono text-mono-md text-forest-green uppercase">03 / THE SECOND LIFE COLLECTION</span>
+      <h2 class="font-display text-display-md-mobile text-charcoal uppercase">GOOD THINGS DESERVE A SECOND LIFE.</h2>
+      <div class="grid grid-cols-2 gap-4">
+        <a href="#collection" class="bg-soft-off-white border border-outline-variant p-2.5 flex flex-col gap-2">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsrelvLHMw1kM8tUgJQ_wLsUw3YYitzJlo5q8bGX6McuSDbIn4r0vXLthgovTOjjrhxgiHY6FI-pZ1ARsfJPCeFaNllEP08sTUHtwWM_wFOSDFthhC4nhzQHQGGUJ4RMSikuL5htNz15xsgc7ugIUBvrIccvc3CtzpOpr-U8m2z9QgC9-1SLG1D6jrYB_vIw_--xo8OOUIq2WQ1wq-1JY4BX6Tjyc-LZNQxk3_QVMIut4gaDnVgjVJSA" alt="The Color Story Tote" class="w-full aspect-[3/4] object-cover">
+          <span class="font-mono text-mono-md text-outline">RT-006 · $16</span>
+          <h3 class="font-title text-title-md text-charcoal">Color Story Tote</h3>
+        </a>
+        <a href="#collection" class="bg-soft-off-white border border-outline-variant p-2.5 flex flex-col gap-2">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-YXtSY_jv0keoUtznLYJmVuB0XLneHBuv6JV9ZFCSMPuMQTYBPBH2RDWR14nL8vU0cgCjtEF14L2XGbLe-sIWEOcYlK3D4zgOhqKJiGFixUV0ZOcQI6qmdovWiXau-cHc4Xwh9KcebLitOy3bwgvolrLXlo_dClsZAuM3Q4JJxeEoUWGMiLuEDocQwlB6IaSyE25zUSVJnXA99rDhelkrqtkG9lNjbteFWwgC1muQshPMBnFmksnvtK7jySYI" alt="The Reborn Denim Jacket" class="w-full aspect-[3/4] object-cover">
+          <span class="font-mono text-mono-md text-outline">RT-002 · $35</span>
+          <h3 class="font-title text-title-md text-charcoal">Reborn Jacket</h3>
+        </a>
+        <a href="#collection" class="bg-soft-off-white border border-outline-variant p-2.5 flex flex-col gap-2">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBZ4mPhwaZnCnQmSDVB29MEDKm3S9Xmh5gtaiDP9MQLCf6BcGeYFeDzSmUO9buV59DSKwZLuhK6JQ6gXNZmCnXJRxDtGHkhBzSK75g3j2ZukVpLqXCQy3hL5daqk25nYL3yWks29FTSDMYukjgS7SUIGDObqC5ygeXZocWURnyNe9XrQFZqAi1h4kjk09gkuWZKBxWff_2FiPARBs-lM2HuBsIp9zLUK9bbwEe7RMWpD8065Ajz8Klw4Pftd4UMIPN3Hw" alt="The Everyday Denim Bag" class="w-full aspect-[3/4] object-cover">
+          <span class="font-mono text-mono-md text-outline">RT-003 · $22</span>
+          <h3 class="font-title text-title-md text-charcoal">Everyday Denim Bag</h3>
+        </a>
+        <a href="#collection" class="bg-soft-off-white border border-outline-variant p-2.5 flex flex-col gap-2">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD-0IxfvM8CDXO_LtQHFMgM1xjG9zbPqWIxsjwUwzl54v0DZ5sv-XwMOKtjJOdz2Pot2IFh8qkHd9wUubmTt42RFCA34t4ps5lIDnp7qfhaBURGYeyjv4yM3JN9ZswJPWnQ1o9MG4hIMXrvhb0RN11BCXT6EbVbyQuhl8o4qsaIoYBjlbSjyXoa1TLDHmlu14O8Q1-TbGD36eXo-Q2n7UbGYkPpnTf7wXE1k7A-wMNzMkbe7cP4ezGFqxfm" alt="The Bloom Embroidered Shirt" class="w-full aspect-[3/4] object-cover">
+          <span class="font-mono text-mono-md text-outline">RT-004 · $20</span>
+          <h3 class="font-title text-title-md text-charcoal">Bloom Shirt</h3>
+        </a>
+      </div>
+      <a href="#collection" class="w-full text-center bg-forest-green text-on-forest-green py-3.5 px-5 rounded-sm font-label text-label-lg">Shop the collection ↗</a>
+    </section>
+
+    <!-- SCENE 11 — #MYSECONDSTORY -->
+    <section id="my-second-story" class="bg-forest-green text-on-forest-green px-5 py-12 flex flex-col gap-6">
+      <span class="font-display text-display-lg-mobile text-mustard">#MySecondStory</span>
+      <h2 class="font-headline text-headline-lg-mobile uppercase">SOME CLOTHES MEAN MORE THAN OTHERS.</h2>
+      <p class="font-body text-body-md opacity-90">
+        An old jacket. A favourite shirt. Some things are worth keeping — just in a different form.
+      </p>
+      <a href="#contact" class="w-full text-center bg-mustard text-on-mustard py-3.5 px-5 rounded-sm font-label text-label-lg">Share your story ↗</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="bg-charcoal text-on-charcoal px-5 py-12 flex flex-col gap-8">
+      <h2 class="font-display text-display-lg-mobile uppercase">GIVE OLD THINGS A NEW STORY.</h2>
+      <div class="flex flex-wrap gap-4 font-mono text-mono-md text-mustard">
+        <a href="#contact">Telegram ↗</a>
+        <a href="#contact">Instagram ↗</a>
+        <a href="#contact">TikTok ↗</a>
+      </div>
+      <div class="font-display text-display-xl-mobile text-center border-t border-outline pt-6">
+        RE<span class="text-terracotta">:</span>THREAD
+      </div>
+      <p class="font-mono text-mono-md text-outline-variant text-center">
+        RE:THREAD is a student business concept. Products, prices and availability are illustrative.
+      </p>
+    </footer>
+
+  </main>
+
+  <script>
+    function toggleMobileMenu() {
+      const menu = document.getElementById("mobile-menu");
+      menu.classList.toggle("hidden");
+    }
+  </script>
+
+
+</body></html>
