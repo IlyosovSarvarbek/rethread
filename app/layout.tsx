@@ -3,7 +3,10 @@ import "@fontsource-variable/space-grotesk";
 import "@fontsource-variable/manrope";
 import "@fontsource-variable/cormorant-garamond/wght-italic.css";
 import "@fontsource/space-mono/latin-400.css";
+import Header from "@/components/layout/header";
+import Footer from "@/components/layout/footer";
 import "./globals.css";
+import "@/components/layout/layout.css";
 
 export const metadata: Metadata = {
   title: { default: "RE:THREAD — Give old things a new story", template: "%s — RE:THREAD" },
@@ -13,7 +16,12 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en">
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        <a href="#content" className="skip button">Skip to content</a>
+        <Header />
+        <main id="content">{children}</main>
+        <Footer />
+      </body>
     </html>
   );
 }
