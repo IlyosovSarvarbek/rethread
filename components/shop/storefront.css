@@ -1,9 +1,10 @@
 .catalogue-filters { display: grid; gap: 15px; background: var(--paper); border: 1px solid var(--line); padding: clamp(12px, 2vw, 22px); margin-top: 24px; }
-.category-buttons, .catalogue-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; }
+.category-buttons, .catalogue-controls, .catalogue-options { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; }
 .chip { border: 1px solid var(--line); background: var(--canvas); color: var(--ink); padding: 7px 12px; font: 400 11px/1.25 var(--mono); min-height: 37px; }
 .chip:hover { border-color: var(--ink); }
 .chip[aria-pressed="true"] { background: var(--ink); color: var(--canvas); border-color: var(--ink); }
-.catalogue-controls { gap: 10px; }
+.catalogue-controls, .catalogue-options { gap: 10px; }
+.mobile-filter-toggle { display: none; }
 .shop-search { position: relative; flex: 1; max-width: 350px; min-width: 150px; }
 .shop-search svg { position: absolute; top: 12px; left: 11px; pointer-events: none; }
 .shop-search input, .shop-sort select { width: 100%; min-height: 42px; border: 1px solid var(--line); background: var(--canvas); padding: 7px 12px; font-size: 13px; }
@@ -20,8 +21,14 @@
 }
 @media (max-width: 760px) {
   .product-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
-  .category-buttons .chip { min-height: 42px; }
-  .shop-search { flex-basis: 100%; max-width: none; }
+  .category-buttons { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; padding-bottom: 6px; }
+  .category-buttons .chip { min-height: 42px; flex: none; }
+  .category-buttons .chip:focus-visible { outline-offset: -3px; }
+  .catalogue-controls { display: grid; grid-template-columns: minmax(0,1fr) auto; }
+  .shop-search { min-width: 0; max-width: none; }
+  .mobile-filter-toggle { display: flex; align-items: center; gap: 6px; min-height: 42px; }
+  .catalogue-options { grid-column: 1 / -1; flex-wrap: nowrap; }
+  .catalogue-controls[data-filters-open="false"] .catalogue-options { display: none; }
   .shop-sort { flex: 1; }
   .shop-sort select { min-width: 0; }
 }

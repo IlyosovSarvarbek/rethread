@@ -14,6 +14,8 @@ import "@/components/inquiry/inquiry.css";
 
 type Props = PageProps<"/shop/[slug]">;
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return products.map(({ slug }) => ({ slug }));
 }

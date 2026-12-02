@@ -20,7 +20,7 @@ export function Hero() {
             <p className="eyebrow hero-label" data-hero-item>Collection 001 — Second Life</p>
             <h1 id="hero-title" className="display">
               <span className="hero-mask"><span data-hero-line>OLD THREADS.</span></span>
-              <span className="hero-mask"><em className="serif accent" data-hero-line>New stories.</em></span>
+              <span className="hero-mask">{" "}<em className="serif accent" data-hero-line>New stories.</em></span>
             </h1>
           </div>
           <div className="hero-copy" data-hero-text>

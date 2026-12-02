@@ -10,6 +10,8 @@ import "@/components/inquiry/inquiry.css";
 
 type Props = PageProps<"/workshops/[slug]">;
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return workshops.map(({ slug }) => ({ slug }));
 }

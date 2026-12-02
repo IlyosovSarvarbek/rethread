@@ -1,6 +1,6 @@
 "use client";
 
-import { Search } from "lucide-react";
+import { Search, SlidersHorizontal } from "lucide-react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useState } from "react";
@@ -28,6 +28,7 @@ function CatalogueFilters({ products, categories, initialCategory }: {
   const [search, setSearch] = useState("");
   const [sort, setSort] = useState<Sort>("featured");
   const [available, setAvailable] = useState(false);
+  const [filtersOpen, setFiltersOpen] = useState(false);
   const term = search.trim().toLowerCase();
 
   const filtered = products.filter((product) => {
@@ -55,10 +56,12 @@ function CatalogueFilters({ products, categories, initialCategory }: {
             <button type="button" className="chip" key={slug} aria-pressed={category === name} onClick={() => setCategory(name)}>{name}</button>
           ))}
         </div>
-        <div className="catalogue-controls">
+        <div className="catalogue-controls" data-filters-open={filtersOpen}>
           <label className="shop-search"><Search size={17} aria-hidden="true" /><span className="sr-only">Search products</span>
             <input type="search" placeholder="Search pieces…" value={search} onChange={(event) => setSearch(event.target.value)} />
           </label>
+          <button type="button" className="chip mobile-filter-toggle" aria-expanded={filtersOpen} aria-controls="catalogue-options" onClick={() => setFiltersOpen(!filtersOpen)}><SlidersHorizontal size={15} aria-hidden="true" /> Filters</button>
+          <div id="catalogue-options" className="catalogue-options">
           <label className="shop-sort"><span className="sr-only">Sort products</span>
             <select value={sort} onChange={(event) => setSort(event.target.value as Sort)}>
               <option value="featured">Sort: Featured</option>
@@ -67,6 +70,7 @@ function CatalogueFilters({ products, categories, initialCategory }: {
             </select>
           </label>
           <label className="shop-available"><input type="checkbox" checked={available} onChange={(event) => setAvailable(event.target.checked)} /> Available only</label>
+          </div>
         </div>
       </section>
       <div className="catalogue-status">

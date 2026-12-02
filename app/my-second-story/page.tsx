@@ -44,7 +44,7 @@ export default function MySecondStory() {
           <p className="eyebrow accent">Illustrative examples</p>
           <h2>What a second story could look like.</h2>
           <div className="studio-grid-list">
-            {campaign.map(({ story, title, description, image }) => <StudioCard key={story} href={`/transformations/${story}`} label="Design concept" title={title} description={description} image={image} />)}
+            {campaign.map(({ story, title, description, image }) => <StudioCard key={story} href={`/transformations/${story}`} heading="h3" label="Design concept" title={title} description={description} image={image} />)}
           </div>
         </section>
         <section className="studio-split equal" id="share-story">

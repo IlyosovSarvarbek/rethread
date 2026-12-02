@@ -8,6 +8,8 @@ import "@/components/studio/studio.css";
 
 type Props = PageProps<"/transformations/[slug]">;
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return transformations.map(({ slug }) => ({ slug }));
 }

@@ -14,7 +14,7 @@ export default function Transformations() {
       </PageIntro>
       <div className="studio-grid-list">
         {transformations.map(({ slug, name, description, stages }) => (
-          <StudioCard key={slug} href={`/transformations/${slug}`} title={name} description={description} image={stages[stages.length - 1].src} label="Before & after" />
+          <StudioCard key={slug} href={`/transformations/${slug}`} title={name} description={description} image={stages[stages.length - 1].src} beforeImage={stages[0]} label="Before & after" />
         ))}
       </div>
       <div className="actions"><Action href="/transform">Start a transformation</Action></div>
