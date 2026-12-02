@@ -1,0 +1,18 @@
+# RE:THREAD development
+
+The feature branch builds on the existing Next.js 16.4.6 and React 19.3 application. Use the App Router with server-rendered pages, typed local JSON, and client components for catalogue controls, inquiries and motion.
+
+## Milestones
+
+- Foundation. Reviewed the desktop and mobile homepage, catalogue and RT-006 product exports, plus the design system. Added the motion and icon libraries and local font packages.
+- Design system and shared layout. Implement the canvas palette, editorial type, stitched details, navigation and footer.
+- Content and homepage. Build the catalogue data, asset library, landing sections and scroll choreography.
+- Store and inquiries. Build the catalogue controls, product passport and Telegram handoff.
+- Studio pages. Complete the campaign, gallery, transformation form, services, workshops and reference pages.
+- Validation. Check the production build, responsive rendering and customer journeys in Chromium.
+
+## Asset inventory
+
+The six HTML files under `design/` are the visual references. The design system mentions component sheets, which were absent from the checkout. The desktop home and detail exports embed the same Signature Crossbody image. Most other photos point to Google-hosted Stitch assets. The Cloud network returned HTTP 403 for that host. The site will use the embedded photograph and local illustrative alternatives, with original references left in place.
+
+Space Grotesk, Manrope, Cormorant Garamond and Space Mono will be served locally. The Cloud machine also denied Google Fonts requests, so the build uses no remote font downloads.
