@@ -8,7 +8,7 @@ The feature branch builds on the existing Next.js 16.4.6 and React 19.3 applicat
 - Design system and shared layout. Established canvas and paper surfaces, four local type families, focus states, and shared photography, buttons and accordions. Added desktop navigation, a native mobile menu dialog, footer and branded 404.
 - Content and homepage. Imported the twelve Stitch catalogue entries and added typed access, five services, three workshops, three stories and campaign examples. Built the full editorial homepage and connected its overlapping image frames, catalogue cards and story sections to optimized local WebP assets.
 - Store and inquiries. Built catalogue search, category chips, price sorting, availability filtering, result count and empty state. Added the remaining catalogue photography and two studio images. Added static product routes, galleries, related pieces and garment passports. Wired product-specific Telegram drafts, personalization, and mobile ordering. No real studio account is configured.
-- Studio pages. Complete the campaign, gallery, transformation form, services, workshops and reference pages.
+- Studio pages. Built the campaign and transformation request pages, draft-only forms, and before/after story routes with a keyboard-operable comparison slider. Services, workshops and reference pages follow.
 - Validation. Check the production build, responsive rendering and customer journeys in Chromium.
 
 ## Asset inventory
