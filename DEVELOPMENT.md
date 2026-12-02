@@ -18,3 +18,4 @@ The six HTML files under `design/` are the visual references. The design system 
 Space Grotesk, Manrope, Cormorant Garamond and Space Mono will be served locally. The Cloud machine also denied Google Fonts requests, so the build uses no remote font downloads.
 
 - Motion foundation. Added scoped GSAP animation, Lenis synchronization, masked hero type, layered parallax and a reduced-motion mode.
+- Scroll storytelling. Added pinned desktop transformation and collection timelines with progress indicators, staged offering entrances, and campaign collage assembly. Mobile and reduced-motion layouts use native scrolling.

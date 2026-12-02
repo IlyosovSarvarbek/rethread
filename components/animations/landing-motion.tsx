@@ -6,6 +6,7 @@ import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
 import "lenis/dist/lenis.css";
+import { animateCollection, animateTransform } from "./storytelling";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
@@ -73,6 +74,41 @@ export default function LandingMotion({ children }: { children: ReactNode }) {
       return () => {
         gsap.ticker.remove(tick);
         lenis.destroy();
+      };
+    }, root.current ?? undefined);
+
+    media.add("(min-width: 1000px) and (min-height: 730px) and (pointer: fine) and (prefers-reduced-motion: no-preference)", () => {
+      const headerHeight = document.querySelector(".site-header")?.getBoundingClientRect().height ?? 72;
+      const landing = root.current;
+      const transformation = select("[data-transformation]")[0] as HTMLElement | undefined;
+      const collection = select("[data-collection]")[0] as HTMLElement | undefined;
+      landing?.classList.add("landing-pinned");
+
+      if (transformation) animateTransform(transformation, headerHeight);
+      const removeCollectionListener = collection ? animateCollection(collection, headerHeight) : undefined;
+
+      select("[data-offer]").forEach((card, index) => {
+        gsap.from(card, {
+          y: 24 + (index % 3) * 13, scale: .97, ease: "none",
+          scrollTrigger: { trigger: card, start: "top 98%", end: "top 62%", scrub: true },
+        });
+      });
+
+      const campaign = select("[data-campaign]")[0];
+      gsap.timeline({ scrollTrigger: { trigger: campaign, start: "top 86%", end: "center 56%", scrub: true } })
+        .from("[data-campaign-hash]", { clipPath: "inset(0 92% 0 0)", ease: "none", duration: .35 })
+        .from("[data-campaign-card]", { y: 36, rotation: (index) => (index - 1) * 6, opacity: .6, stagger: .12, duration: .55 }, .13);
+
+      let mounted = true;
+      document.fonts.ready.then(() => { if (mounted) ScrollTrigger.refresh(); });
+      const observer = new ResizeObserver(() => ScrollTrigger.refresh());
+      if (collection) observer.observe(collection);
+
+      return () => {
+        mounted = false;
+        observer.disconnect();
+        removeCollectionListener?.();
+        landing?.classList.remove("landing-pinned");
       };
     }, root.current ?? undefined);
 
