@@ -1,12 +1,23 @@
-import { Action } from "@/components/ui/editorial";
+import {
+  CampaignPreview, Collection, Community, Forgotten, Hero, Offerings,
+  Personalization, Process, Transformation, WorkshopPreview,
+} from "@/components/landing/sections";
+import "@/components/landing/landing.css";
+import "@/components/shop/cards.css";
 
 export default function Home() {
   return (
-    <section className="wrap band">
-      <p className="eyebrow accent">RE:THREAD studio</p>
-      <h1 className="display">Old threads.<br /><em className="serif accent">New stories.</em></h1>
-      <p className="lede my-6">Give old things a new story.</p>
-      <Action href="/shop">Explore the collection</Action>
-    </section>
+    <div className="landing">
+      <Hero />
+      <Forgotten />
+      <Transformation />
+      <Offerings />
+      <Collection />
+      <Personalization />
+      <Process />
+      <WorkshopPreview />
+      <CampaignPreview />
+      <Community />
+    </div>
   );
 }
