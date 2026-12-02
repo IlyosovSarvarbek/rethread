@@ -149,12 +149,17 @@
   .philosophy { border-left: 0; border-top: 1px dashed var(--line); padding: 25px 0 0; }
 }
 
-.landing-pinned .transformation, .landing-pinned .collection { padding-block: clamp(24px, 5.5vh, 56px); }
-.landing-pinned .transformation .section-top, .landing-pinned .collection .section-top { margin-bottom: 20px; }
-.landing-pinned .transformation .headline, .landing-pinned .collection .headline { font-size: clamp(38px, 4vw, 60px); }
-.landing-pinned .stage .photo { aspect-ratio: 1.53; max-height: 31vh; }
-.landing-pinned .collection .product-photo { aspect-ratio: auto; height: clamp(190px, 39vh, 385px); }
-.landing-pinned .collection .product-photo img { object-fit: contain; }
+/* Use the same section geometry before and after the motion code loads. */
+@media (min-width: 1000px) and (min-height: 730px) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .transformation, .collection { padding-block: clamp(24px, 5.5vh, 56px); }
+  .transformation .section-top, .collection .section-top { margin-bottom: 20px; }
+  .transformation .headline, .collection .headline { font-size: clamp(38px, 4vw, 60px); }
+  .stage .photo { aspect-ratio: 1.53; max-height: 31vh; }
+  .collection .product-photo { aspect-ratio: auto; height: clamp(190px, 39vh, 385px); }
+  .collection .product-photo img { object-fit: contain; }
+  .collection-link { margin-top: 13px; }
+}
 .landing-pinned .collection-viewport { overflow: clip; }
 .landing-pinned .story-progress { display: block; }
-.landing-pinned .collection-link { margin-top: 13px; }
+.editorial-word { display: inline-block; overflow: clip; vertical-align: top; padding-bottom: .08em; }
+.editorial-word > span { display: inline-block; }

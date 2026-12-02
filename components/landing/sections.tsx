@@ -5,6 +5,17 @@ import ProductCard from "@/components/shop/product-card";
 import { campaign, featuredProducts, services, transformations, workshops } from "@/lib/catalogue";
 import { site } from "@/lib/site";
 
+function EditorialWords({ text }: { text: string }) {
+  return (
+    <span data-word-reveal>
+      <span className="sr-only">{text}</span>
+      <span aria-hidden="true">
+        {text.split(" ").map((word, index) => <span key={index} className="editorial-word"><span>{word}</span>{" "}</span>)}
+      </span>
+    </span>
+  );
+}
+
 export function Hero() {
   return (
     <>
@@ -58,7 +69,7 @@ export function Forgotten() {
         </figure>
         <div className="editorial-copy">
           <p className="eyebrow on-dark">The forgotten wardrobe</p>
-          <h2 className="headline" data-reveal>WHAT ABOUT THE CLOTHES YOU NO LONGER WEAR?</h2>
+          <h2 className="headline" data-reveal><EditorialWords text="WHAT ABOUT THE CLOTHES YOU NO LONGER WEAR?" /></h2>
           <p className="serif editorial-quote">Keep them. Throw them away. Or give them a new story.</p>
           <p className="lede">Your wardrobe might already contain the materials for your next favourite piece.</p>
           <a href="#transformation" className="text-link">See the possibility <ArrowDown size={17} aria-hidden="true" /></a>
@@ -76,7 +87,7 @@ export function Transformation() {
         <div className="section-top">
           <div>
             <p className="eyebrow accent">01 / The art of transformation</p>
-            <h2 className="headline" data-reveal>SAME MATERIAL.<br /><em className="serif accent">A different story.</em></h2>
+            <h2 className="headline" data-reveal><EditorialWords text="SAME MATERIAL." /><br /><em className="serif accent">A different story.</em></h2>
           </div>
           <div className="transform-links">
             {transformations.map(({ slug, name }) => <Link key={slug} href={`/transformations/${slug}`}>{name} <ArrowUpRight size={13} aria-hidden="true" /></Link>)}
@@ -134,7 +145,7 @@ export function Collection() {
     <section className="band collection" id="collection" data-collection>
       <div className="wrap">
         <div className="section-top">
-          <div><p className="eyebrow accent">03 / The Second Life Collection</p><h2 className="headline" data-reveal>GOOD THINGS DESERVE A <em className="serif accent">SECOND LIFE.</em></h2></div>
+          <div><p className="eyebrow accent">03 / The Second Life Collection</p><h2 className="headline" data-reveal><EditorialWords text="GOOD THINGS DESERVE A" />{" "}<em className="serif accent">SECOND LIFE.</em></h2></div>
           <p className="eyebrow">Illustrative collection · {String(featuredProducts.length).padStart(2, "0")} featured pieces</p>
         </div>
         <div className="collection-viewport" data-collection-viewport>

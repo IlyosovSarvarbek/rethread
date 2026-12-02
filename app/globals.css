@@ -85,3 +85,13 @@ figure { min-width: 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+@supports (interpolate-size: allow-keywords) {
+  .accordion { interpolate-size: allow-keywords; }
+  .accordion::details-content {
+    overflow: clip;
+    block-size: 0;
+    transition: block-size .23s ease-out, content-visibility .23s allow-discrete;
+  }
+  .accordion[open]::details-content { block-size: auto; }
+}

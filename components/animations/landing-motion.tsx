@@ -35,6 +35,13 @@ export default function LandingMotion({ children }: { children: ReactNode }) {
         });
       });
 
+      select("[data-word-reveal]").forEach((heading) => {
+        gsap.from(heading.querySelectorAll(".editorial-word > span"), {
+          yPercent: 82, opacity: .35, stagger: .035, duration: .58, ease: "power3.out",
+          scrollTrigger: { trigger: heading, start: "top 93%", once: true },
+        });
+      });
+
       const footer = document.querySelector("[data-footer-wordmark]");
       if (footer) {
         gsap.from(footer, {
@@ -59,6 +66,19 @@ export default function LandingMotion({ children }: { children: ReactNode }) {
       });
       const tick = (time: number) => lenis.raf(time * 1000);
 
+      const button = select(".hero-copy .button:not(.button-outline)")[0] as HTMLElement | undefined;
+      const x = gsap.quickTo(button ?? [], "x", { duration: .38, ease: "power3.out" });
+      const y = gsap.quickTo(button ?? [], "y", { duration: .38, ease: "power3.out" });
+      const attract = (event: PointerEvent) => {
+        if (event.pointerType !== "mouse" || !button) return;
+        const bounds = button.getBoundingClientRect();
+        x((event.clientX - bounds.left - bounds.width / 2) * .12);
+        y((event.clientY - bounds.top - bounds.height / 2) * .18);
+      };
+      const reset = () => { x(0); y(0); };
+      button?.addEventListener("pointermove", attract);
+      button?.addEventListener("pointerleave", reset);
+
       lenis.on("scroll", ScrollTrigger.update);
       gsap.ticker.add(tick);
 
@@ -72,6 +92,8 @@ export default function LandingMotion({ children }: { children: ReactNode }) {
       });
 
       return () => {
+        button?.removeEventListener("pointermove", attract);
+        button?.removeEventListener("pointerleave", reset);
         gsap.ticker.remove(tick);
         lenis.destroy();
       };
@@ -89,7 +111,7 @@ export default function LandingMotion({ children }: { children: ReactNode }) {
 
       select("[data-offer]").forEach((card, index) => {
         gsap.from(card, {
-          y: 24 + (index % 3) * 13, scale: .97, ease: "none",
+          y: 24 + (index % 3) * 13, scale: .965, rotation: (index % 2 ? 1 : -1), ease: "none",
           scrollTrigger: { trigger: card, start: "top 98%", end: "top 62%", scrub: true },
         });
       });

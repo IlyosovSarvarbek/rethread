@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import InquiryForm from "@/components/inquiry/inquiry-form";
 import { Action, PageIntro } from "@/components/ui/editorial";
 import { site } from "@/lib/site";
+import { telegramUrl } from "@/lib/telegram";
 import "@/components/studio/studio.css";
 import "@/components/inquiry/inquiry.css";
 
@@ -26,7 +27,7 @@ export default function Contact() {
           <p>{site.location || "Studio location to be confirmed."}</p>
           <p>{site.hours || "Opening hours to be confirmed."}</p>
           {site.email && <p>Email <a className="text-link" href={`mailto:${site.email}`}>{site.email}</a></p>}
-          {!site.telegram && <p>The business Telegram username is pending setup.</p>}
+          {!telegramUrl("") && <p>The business Telegram username is pending setup.</p>}
           <div className="actions">
             {site.instagram && <Action href={site.instagram} secondary>Instagram</Action>}
             {site.tiktok && <Action href={site.tiktok} secondary>TikTok</Action>}

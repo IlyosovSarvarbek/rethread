@@ -23,10 +23,12 @@ body:has(.mobile-menu[open]) { overflow: hidden; }
 .footer-lead { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 28px; padding-bottom: 34px; }
 .footer-lead h2 { margin-top: 12px; }
 .footer-links { display: flex; gap: 12px 24px; flex-wrap: wrap; border-block: 1px dashed #938e82; padding-block: 20px; font-weight: 700; font-size: 13px; }
-.footer-wordmark { font: 700 clamp(56px, 17vw, 245px)/.86 var(--display); letter-spacing: -.09em; margin: 28px 0; white-space: nowrap; }
+.footer-wordmark { font: 700 clamp(54px, 16.2vw, 233px)/.86 var(--display); letter-spacing: -.09em; margin: 28px 0; white-space: nowrap; }
 .footer-notice { border-top: 1px solid #938e82; padding-top: 14px; font-size: 12px; }
 @keyframes menu-enter { from { transform: translateX(100%); } to { transform: translateX(0); } }
 @media (max-width: 960px) {
   .desktop-nav, .header-cta { display: none; }
   .menu-toggle { display: grid; margin-right: -8px; }
 }
+
+.footer-socials { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 14px; }

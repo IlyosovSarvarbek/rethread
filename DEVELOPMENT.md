@@ -20,3 +20,4 @@ Space Grotesk, Manrope, Cormorant Garamond and Space Mono will be served locally
 - Motion foundation. Added scoped GSAP animation, Lenis synchronization, masked hero type, layered parallax and a reduced-motion mode.
 - Scroll storytelling. Added pinned desktop transformation and collection timelines with progress indicators, staged offering entrances, and campaign collage assembly. Mobile and reduced-motion layouts use native scrolling.
 - First browser pass. Checked key routes at 1440, 1280, 768, 390 and 360 pixels. Applied compact mobile filters, paired gallery previews and correct HTTP 404 handling for unknown catalogue and studio slugs.
+- Motion refinement. Added word masks, a mouse-only hero CTA effect, disclosure transitions and consistent desktop section geometry before motion mounts.
