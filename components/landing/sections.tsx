@@ -1,5 +1,6 @@
 import { ArrowDown, ArrowRight, ArrowUpRight, Camera, Scissors, Send, Store } from "lucide-react";
 import Link from "next/link";
+import { Fragment } from "react";
 import { Action, Photo } from "@/components/ui/editorial";
 import ProductCard from "@/components/shop/product-card";
 import { campaign, featuredProducts, services, transformations, workshops } from "@/lib/catalogue";
@@ -10,7 +11,12 @@ function EditorialWords({ text }: { text: string }) {
     <span data-word-reveal>
       <span className="sr-only">{text}</span>
       <span aria-hidden="true">
-        {text.split(" ").map((word, index) => <span key={index} className="editorial-word"><span>{word}</span>{" "}</span>)}
+        {text.split(" ").map((word, index) => (
+          <Fragment key={index}>
+            {index > 0 && " "}
+            <span className="editorial-word"><span>{word}</span></span>
+          </Fragment>
+        ))}
       </span>
     </span>
   );

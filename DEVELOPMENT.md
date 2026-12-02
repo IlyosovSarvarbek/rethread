@@ -23,3 +23,5 @@ Space Grotesk, Manrope, Cormorant Garamond and Space Mono will be served locally
 - Motion refinement. Added word masks, a mouse-only hero CTA effect, disclosure transitions and consistent desktop section geometry before motion mounts.
 
 - Final QA. Verified the clean install, production build, TypeScript, ESLint and all 13 Chromium tests. A separate build with a test username verified the configured Telegram link without sending a message. Made the mobile transformation strip keyboard-scrollable.
+
+- Final visual pass. Corrected spacing for individually animated words after inspecting the pinned transformation at desktop size and the editorial typography at tablet size.

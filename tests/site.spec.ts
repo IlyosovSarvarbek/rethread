@@ -66,8 +66,9 @@ test("product gallery, order draft and personalization", async ({ page }) => {
   await page.getByRole("textbox", { name: "Initials" }).fill("A&B");
   await expect(page.locator(".message-text")).toContainText("embroidered initials A&B");
   await expect(page.locator(".message-text")).toContainText("Product ID: RT-006");
-  if (telegramUrl("")) {
-    const link = page.getByRole("link", { name: "Order via Telegram" });
+  const link = page.getByRole("link", { name: "Order via Telegram" });
+  if (telegramUrl("")) await expect(link).toBeVisible();
+  if (await link.count()) {
     const url = new URL((await link.getAttribute("href"))!);
     expect(url.searchParams.get("text")).toContain("A&B");
     expect(url.hostname).toBe("t.me");
